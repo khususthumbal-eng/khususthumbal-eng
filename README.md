@@ -89,6 +89,9 @@
   <a href="https://x.com/glomenggavj351#:~:text=noval%20alparezi-,%40glomenggavj351,-Joined%20May%202026">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Twitter.svg" alt="Twitter" width="40" />
   </a>
+  <a href="https://wa.me/81949182092">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
+  </a>
   <a href="http://www.youtube.com/@26_152_RadoMuliadi">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40" />
   </a>
